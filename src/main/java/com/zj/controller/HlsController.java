@@ -1,15 +1,11 @@
 package com.zj.controller;
-
 import java.io.IOException;
-
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.zj.common.AjaxResult;
 import com.zj.dto.CameraDto;
@@ -17,7 +13,6 @@ import com.zj.entity.Camera;
 import com.zj.mapper.CameraMapper;
 import com.zj.service.HlsService;
 import com.zj.vo.CameraVo;
-
 import cn.hutool.core.io.IORuntimeException;
 import cn.hutool.core.util.StrUtil;
 import cn.hutool.crypto.digest.MD5;
